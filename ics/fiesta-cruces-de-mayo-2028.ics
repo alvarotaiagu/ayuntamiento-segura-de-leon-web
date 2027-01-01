@@ -4,13 +4,13 @@ PRODID:-//Ayuntamiento de Segura de León//Agenda//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:fiesta-cruces-de-mayo-2026@segura-de-leon.agenda
-DTSTAMP:20261231T131742Z
-DTSTART;VALUE=DATE:20260503
-DTEND;VALUE=DATE:20260504
+UID:fiesta-cruces-de-mayo-2028@segura-de-leon.agenda
+DTSTAMP:20270101T134916Z
+DTSTART;VALUE=DATE:20280503
+DTEND;VALUE=DATE:20280504
 SUMMARY:Cruces de Mayo
 LOCATION:Noche del 2 al 3 de mayo\, Segura de León
 URL:https://alvarotaiagu.github.io/ayuntamiento-segura-de-leon-web/agenda.h
- tml#evento-fiesta-cruces-de-mayo-2026
+ tml#evento-fiesta-cruces-de-mayo-2028
 END:VEVENT
 END:VCALENDAR

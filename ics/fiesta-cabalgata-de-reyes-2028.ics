@@ -4,12 +4,12 @@ PRODID:-//Ayuntamiento de Segura de León//Agenda//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:fiesta-candelaria-y-san-blas-2026@segura-de-leon.agenda
-DTSTAMP:20261231T131742Z
-DTSTART;VALUE=DATE:20260202
-DTEND;VALUE=DATE:20260203
-SUMMARY:Candelaria y San Blas
+UID:fiesta-cabalgata-de-reyes-2028@segura-de-leon.agenda
+DTSTAMP:20270101T134916Z
+DTSTART;VALUE=DATE:20280105
+DTEND;VALUE=DATE:20280106
+SUMMARY:Cabalgata de Reyes
 URL:https://alvarotaiagu.github.io/ayuntamiento-segura-de-leon-web/agenda.h
- tml#evento-fiesta-candelaria-y-san-blas-2026
+ tml#evento-fiesta-cabalgata-de-reyes-2028
 END:VEVENT
 END:VCALENDAR
